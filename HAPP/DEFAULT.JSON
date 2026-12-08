@@ -1,5 +1,5 @@
 {
-  "Name": "GrimbirdVPN Default",
+  "Name": "Lexa Vpn",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
   "RemoteDns": "8.8.8.8",
@@ -88,6 +88,6 @@
   "ProxyIp": [],
   "BlockSites": [],
   "BlockIp": [],
-  "DomainStrategy": "IPIfNonMatch",
+  "DomainStrategy": "AsIs",
   "FakeDNS": "false"
 }
