@@ -1,5 +1,5 @@
 {
-  "Name": "Lexa Vpn",
+  "Name": "Lexa8090",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
   "RemoteDns": "8.8.8.8",
@@ -86,7 +86,11 @@
     "geosite:telegram"
   ],
   "ProxyIp": [],
-  "BlockSites": [],
+  "BlockSites": [
+    "geosite:win-spy"
+    "geosite:win-torrent"
+    "geosite:category-ads"
+  ],
   "BlockIp": [],
   "DomainStrategy": "AsIs",
   "FakeDNS": "false"
