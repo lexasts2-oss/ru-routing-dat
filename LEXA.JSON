@@ -87,9 +87,9 @@
   ],
   "ProxyIp": [],
   "BlockSites": [
-    "geosite:win-spy"
-    "geosite:win-torrent"
-    "geosite:category-ads"
+    "geosite:win-spy",
+    "geosite:win-torrent",
+    "geosite:category-ads",
   ],
   "BlockIp": [],
   "DomainStrategy": "AsIs",
